@@ -48,7 +48,8 @@ while(True) :
             if t != "額滿" :
                 warm()
         now = datetime.now()
-        print(now, " : all full")
+        with open("log.txt", "a") as f:
+            f.write(str(now) + " : all full\n")
         time.sleep(30)
     except Exception as e:
         print("error:", e)
